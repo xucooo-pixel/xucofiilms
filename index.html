@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Movie Collection</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🎬 My Movies</h1>
+
+      <form id="movieForm">
+        <input type="text" id="title" placeholder="Movie Title" required />
+        <input
+          type="number"
+          id="duration"
+          placeholder="Duration (minutes)"
+          required
+        />
+        <input type="number" id="year" placeholder="Release Year" required />
+        <button type="submit">Add Movie</button>
+      </form>
+
+      <p id="loading"></p>
+
+      <ul id="movieList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
