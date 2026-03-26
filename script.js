@@ -31,7 +31,7 @@ form.addEventListener("submit", async (e) => {
 
 async function fetchAllMovies() {
   movieList.innerHTML = "";
-  loadingText.textContent = "იტვირთება...";
+  loadingText.textContent = "loading...";
 
   try {
     const response = await fetch(API_URL);
@@ -45,7 +45,7 @@ async function fetchAllMovies() {
       movieList.appendChild(li);
     });
   } catch (error) {
-    loadingText.textContent = "შეცდომა!";
+    loadingText.textContent = "mistake!";
     console.error(error);
   }
 }
